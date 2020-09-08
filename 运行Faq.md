@@ -9,3 +9,11 @@ TNN的benchmark文件夹里只放了proto，没有weights，只是用来评估�
 
 ## 集成TNN静态库运行出错，错误信息：Error：not support model type
 添加编译选项 -Wl,--whole-archive tnn -Wl,--no-whole-archive
+
+## cv::Mat如何转换成TNN::Mat
+```
+cv::Mat cv_mat;
+MatType mat_type = N8UC3;
+DimsVector dims = {1, cv_mat.channels(), cv_mat.rows, cv_mat.cols};
+auto tnn_mat = new TNN::Mat(DeviceType, mat_type, dims, (void *)cv_mat.ptr);
+```
