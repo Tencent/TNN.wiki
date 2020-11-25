@@ -13,7 +13,7 @@ TNN的benchmark文件夹里只放了proto，没有weights，只是用来评估�
 ## cv::Mat如何转换成TNN::Mat
 ```
 cv::Mat cv_mat;
-MatType mat_type = N8UC3;
+MatType mat_type = N8UC4; // if cv_mat.channels() == 3, then mat_type = N8UC3.
 DimsVector dims = {1, cv_mat.channels(), cv_mat.rows, cv_mat.cols};
 auto tnn_mat = new TNN::Mat(DeviceType, mat_type, dims, (void *)cv_mat.ptr);
 ```
