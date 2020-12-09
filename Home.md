@@ -6,4 +6,4 @@
 
 [性能问题](https://github.com/Tencent/TNN/wiki/%E6%80%A7%E8%83%BDFaq)
 
-[错误码问题](https://github.com/Tencent/TNN/wiki/%E6%80%A7%E8%83%BDFaq)
+[错误码问题](https://github.com/Tencent/TNN/wiki/%E9%94%99%E8%AF%AF%E7%A0%81)
